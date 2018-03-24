@@ -55,25 +55,25 @@ tasks:
 This is the JSON version of the above YAML file
 ```json
 {
-  "groups": [
+  "phases": [
     [
       {
         "tag": "frontend",
-        "directive": "frontend"
+        "task": "frontend"
       },
       {
         "tag": "backend",
-        "directive": "backend"
+        "task": "backend"
       }
     ],
     [
       {
         "tag": "dockerize",
-        "directive": "dockerize"
+        "task": "dockerize"
       }
     ]
   ],
-  "directives": {
+  "tasks": {
     "backend": {
       "require": {
         "build_tool": {
