@@ -1,14 +1,14 @@
 ## Example `pmake.yml`
 This is the `pmake` specification file that is used for the [Short.ly URL Shortener](https://github.com/emm035/short.ly). It specifies a 2-step build that involves compiling the frontend and backend (step 1) followed by dockerizing the results (step 2).
 ```yaml
-groups:
+phases:
 - - tag: frontend
-    directive: frontend
+    task: frontend
   - tag: backend
-    directive: backend
+    task: backend
 - - tag: dockerize
-    directive: dockerize
-directives:
+    task: dockerize
+tasks:
   backend:
     require:
       build_tool:
