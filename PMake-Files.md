@@ -1,8 +1,8 @@
 # `pmake.yml`/`pmake.json`
 To use PMake, create a PMake configuration file (`pmake.yml` or `pmake.json`) in the root directory of the project. The format of the file is described below:
 
-## groups (required):
-`groups` describes the groups of build tasks to be run in parallel. This means it is a list of lists, where the inner group contains objects with a `tag` and `task` property.
+## phases (required):
+`phases` describes the groups of build tasks to be run in parallel. This means it is a list of lists, where the inner group contains objects with a `tag` and `task` property.
 
 - #### tag (required)
     `tag` is the string to be printed on the left side of the logger
